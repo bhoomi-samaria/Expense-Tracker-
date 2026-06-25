@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Expense Tracker</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Add Expense</a></li>
+            <li><a href="#">Reports</a></li>
+            <li><a href="#">Profile</a></li>
+        </ul>
+
+        <button class="logout-btn">Logout</button>
+    </nav>
+
+
+    <!-- Dashboard -->
+    <!-- <section class="dashboard">
+
+        <div class="card income-card">
+            <h2>Total Income</h2>
+            <p>₹50,000</p>
+        </div>
+
+        <div class="card expense-card">
+            <h2>Total Expense</h2>
+            <p>₹20,000</p>
+        </div>
+
+        <div class="card balance-card">
+            <h2>Balance</h2>
+            <p>₹30,000</p>
+        </div>
+
+    </section> -->
+
+
+    <!-- Expense Form -->
+    <section class="form-section">
+        <h1>Add Expense</h1>
+
+        <form class="expense-form">
+
+            <input type="text" placeholder="Expense Title">
+
+            <input type="number" placeholder="Amount">
+
+            <select>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Bills</option>
+            </select>
+
+            <input type="date">
+
+            <textarea placeholder="Notes"></textarea>
+
+            <button type="submit">Add Expense</button>
+
+        </form>
+    </section>
+
+
+    <!-- Expense Cards -->
+    <section class="expense-container">
+<!-- 
+        <div class="expense-box">
+            <h2>Food Expense</h2>
+            <p>₹450</p>
+            <p>Category: Food</p>
+            <p>Date: 20 Aug 2026</p>
+
+            <div class="btn-group">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+
+        <div class="expense-box">
+            <h2>Travel Expense</h2>
+            <p>₹1200</p>
+            <p>Category: Travel</p>
+            <p>Date: 18 Aug 2026</p> -->
+
+            <div class="btn-group">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Table -->
+    <section class="table-section">
+
+        <h1>Expense History</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Title</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>20 Aug</td>
+                    <td>Food</td>
+                    <td>Food</td>
+                    <td>₹450</td>
+                    <td>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>18 Aug</td>
+                    <td>Travel</td>
+                    <td>Travel</td>
+                    <td>₹1200</td>
+                    <td>
+                        <button>Edit</button>
+                        <button>Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
+
+    <!-- Search Filter -->
+    <section class="search-section">
+
+        <input type="text" placeholder="Search Expense">
+
+        <select>
+            <option>All Categories</option>
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+        </select>
+
+        <button>Filter</button>
+
+    </section>
+
+
+    <!-- Report Buttons -->
+    <section class="report-section">
+
+        <button>Weekly Report</button>
+        <button>Monthly Report</button>
+        <button>Yearly Report</button>
+        <button>Export PDF</button>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

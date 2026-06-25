@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login & Signup</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <!-- Login -->
+    <div id="login-box">
+
+        <h2>Login</h2>
+
+        <form id="loginForm">
+
+             <div class="form-control">
+
+                <label>Name</label>
+
+                <input
+                    type="Name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-control">
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    required
+                >
+
+            </div>
+
+            <div class="form-control">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    required
+                >
+
+            </div>
+
+            <button type="submit"
+                    class="btn">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <p>
+
+            Don't have an account?
+
+            <span onclick="showSignup()"
+                  class="link">
+
+                Sign Up
+
+            </span>
+
+        </p>
+
+    </div>
+
+    <!-- Signup -->
+    <div id="signup-box"
+         style="display:none;">
+
+        <h2>Sign Up</h2>
+
+        <form id="signupForm">
+
+            <div class="form-control">
+
+                <label>Name</label>
+
+                <input
+                    type="text"
+                    required
+                >
+
+            </div>
+
+            <div class="form-control">
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    required
+                >
+
+            </div>
+
+            <div class="form-control">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    required
+                >
+
+            </div>
+
+            <button type="submit"
+                    class="btn">
+
+                Sign Up
+
+            </button>
+
+        </form>
+
+        <p>
+
+            Already have an account?
+
+            <span onclick="showLogin()"
+                  class="link">
+
+                Login
+
+            </span>
+
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+function showSignup(){
+
+    document.getElementById(
+        "login-box"
+    ).style.display = "none";
+
+    document.getElementById(
+        "signup-box"
+    ).style.display = "block";
+}
+
+function showLogin(){
+
+    document.getElementById(
+        "signup-box"
+    ).style.display = "none";
+
+    document.getElementById(
+        "login-box"
+    ).style.display = "block";
+}
+
+// Login
+document.getElementById(
+    "loginForm"
+).addEventListener(
+    "submit",
+    function(e){
+
+        e.preventDefault();
+
+        window.location.href =
+        "index.html";
+    }
+);
+
+// Signup
+document.getElementById(
+    "signupForm"
+).addEventListener(
+    "submit",
+    function(e){
+
+        e.preventDefault();
+
+        alert(
+            "Signup Successful!"
+        );
+
+        showLogin();
+    }
+);
+
+</script>
+
+</body>
+
+</html>
